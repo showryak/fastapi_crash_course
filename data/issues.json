@@ -1,0 +1,16 @@
+[
+  {
+    "id": "3faac0dd-a016-4b0a-81c1-8112914d4362",
+    "title": "Not Learning Python",
+    "description": "Why I did not learn python earlier",
+    "priority": "high",
+    "status": "open"
+  },
+  {
+    "id": "b3217b8a-3b70-43c7-b9b5-269db99d1a25",
+    "title": "Should learn MCP servers",
+    "description": "Learn MCP servers in cursor or vscode and hands on with ai coding",
+    "priority": "high",
+    "status": "open"
+  }
+]
